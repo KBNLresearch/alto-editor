@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg. 
+
+<https://codeberg.org/KBNLresearch/alto-editor>
+
+
 Alto Edit
 -----------
 
