@@ -1,7 +1,7 @@
 Alto Edit
 -----------
 
-Demo: http://altoedit.kbresearch.nl
+Demo: http://altoedit.kbresearch.nl (No longer available)
 
 Browser based post correction tool for Alto XML files:
 
